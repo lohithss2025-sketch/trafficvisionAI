@@ -1,0 +1,47 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & build
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node & Frontend dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+.oxlintrc.json
+
+# Local Databases & ML Models
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+test_trafficvision.db
+trafficvision.db
+backend/trafficvision.db
+backend/app/trafficvision.db
+models/*.pkl
+models/*.keras
+datasets/
+*.zip
+*.gpkg
+
+# IDE & System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
